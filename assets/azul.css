@@ -1,4 +1,20 @@
 .skip:not(:focus) { clip-path:inset(50%); }
+@media(max-width:740px) {
+  .cover .mast { display:grid; grid-template-columns:minmax(max-content,1fr) max-content 44px; align-items:center; gap:clamp(.3rem,1.8vw,.75rem); }
+  .mast > a:first-child { display:inline-flex; align-items:center; min-height:44px; }
+  .mast .brand,.mast .nav-cta { white-space:nowrap; }
+  .mast .nav-cta { min-height:44px; font-size:.82rem; line-height:1.15; padding:.5rem .85rem; }
+  .mast .cta-article { display:none; }
+  .mast .menu { width:44px; height:44px; padding:0; }
+  .mast nav a,.hero-actions .quiet-link,.trust-row > a,.desk-bar a,.contacts a,.foot a,
+  .desk-intro .desk-cases,.signature-note a { min-height:44px; display:inline-flex; align-items:center; }
+  .cover .project-switch button,.folio-controls button,.desk-options button,#motion,#umbrella { min-height:44px; }
+  .desk-form button { min-width:44px; min-height:44px; }
+}
+@media(max-width:370px) {
+  .cover .mast { margin-inline:-.45rem; }
+  .mast .nav-cta { padding-inline:.65rem; }
+}
 .cover:has(.trust-grid) { padding-bottom:clamp(1.3rem,2.5vw,2.5rem); }
 .cover .trust-row:has(.trust-grid) {
   position:relative; inset:auto; margin-top:auto; padding-top:clamp(1.6rem,3vw,3rem);

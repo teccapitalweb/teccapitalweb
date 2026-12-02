@@ -1,0 +1,35 @@
+@media (max-width:740px) and (orientation:portrait) {
+  .topbar { min-height:48px; height:48px; }
+  .showroom .kiosk-controls {
+    top:48px; left:0; right:0; opacity:1; transform:none;
+    display:grid; grid-template-columns:44px 1fr 44px 1fr 1.35fr;
+    gap:4px; padding:4px 8px; background:#101114;
+  }
+  .kiosk-controls button { min-height:44px; min-width:0; font-size:.75rem; line-height:1.1; padding:.25rem; }
+  .stage { inset:100px 0 44px; overflow-y:auto; }
+  .timeline { height:44px; min-height:44px; grid-template-columns:1fr auto; }
+  .timeline-total,.timeline-label span { font-size:.73rem; }
+  /* The mobile index provides the same sixteen destinations as the progress lines. */
+  .timeline-track { display:none; }
+  .intro-layout { grid-template-columns:1fr; padding:1.2rem; }
+  .intro-copy { max-width:88%; }
+  .intro-copy h1 { font-size:clamp(3.2rem,13vw,5.5rem); }
+  .intro-sub { font-size:1rem; width:min(100%,29ch); margin:1.3rem 0 0; }
+  .tec-monument { opacity:.36; }
+  .project-layout { grid-template-columns:minmax(0,1fr); grid-template-rows:auto minmax(12rem,1fr); height:auto; min-height:100%; }
+  .project-copy { padding:1.3rem; }
+  .project-copy h2,.expo-layout .project-copy h2,.dulcelab-layout .project-copy h2 { font-size:clamp(2.6rem,11vw,4.8rem); margin:.6rem 0 .85rem; }
+  .project-copy > p { font-size:1rem; max-width:42ch; }
+  .tag-row { gap:.3rem; margin-top:.8rem; }
+  .tag-row span { font-size:.75rem; }
+  .dulcelab-layout .project-copy { position:relative; top:auto; transform:none; width:100%; }
+  .dulcelab-poster { top:auto; bottom:1rem; height:40%; width:auto; aspect-ratio:4 / 5; }
+  .project-menu { padding:1rem; overflow-y:auto; }
+  .project-menu-head { min-height:44px; font-size:.75rem; }
+  .project-menu-head button { min-height:44px; font-size:.8rem; }
+  .project-menu-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .project-menu-grid button { min-height:48px; align-items:center; gap:.35rem; padding:.45rem; }
+  .project-menu-grid strong { font-size:.85rem; }
+  .project-menu-grid span { font-size:.65rem; align-self:center; }
+  .project-menu > p { display:none; }
+}
