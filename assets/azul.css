@@ -54,6 +54,7 @@ body:has(#case[open]) { overflow:visible; }
 .case-demo ol { padding:0; margin:1.4rem 0 0; list-style:none; display:grid; gap:1.5rem; }
 .case-demo figure { margin:0; overflow:hidden; border:1px solid #c5cdd6; border-radius:.65rem; background:#fff; }
 .case-demo img { display:block; width:100%; height:auto; }
+.case-demo img.case-demo-form { max-width:25rem; margin-inline:auto; }
 .case-demo figcaption { padding:.85rem 1rem; border-top:1px solid #e1e5ea; }
 .case-demo figcaption p { margin:.3rem 0 0; color:#4d5360; }
 .cover .project-switch button[aria-pressed=true] { background:#354c70; color:#e4eeff; }
