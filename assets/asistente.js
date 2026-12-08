@@ -5,6 +5,10 @@
   const input = form.elements.consulta;
   const send = form.querySelector('button');
   const options = chat.querySelector('.desk-options');
+  const handoff = chat.querySelector('.desk-handoff');
+  const projectBrief = document.querySelector('#brief textarea');
+  const visitorNotes = [];
+  let transferredNotes = '';
   const start = ['Automatizar una tarea', 'Crear un sitio web', 'Diseñar una plataforma', 'Consultar datos con IA'];
   const topics = {
     crm: {
@@ -119,7 +123,7 @@
       const button = document.createElement('button');
       button.type='button';
       button.textContent=label;
-      button.addEventListener('click',()=>submit(label));
+      button.addEventListener('click',()=>submit(label, false));
       options.append(button);
     }
   }
@@ -135,9 +139,13 @@
     }
     log.append(bubble);
   }
-  function submit(value) {
+  function submit(value, writtenByVisitor = true) {
     const question=value.trim();
     if (!question) return;
+    if (writtenByVisitor) {
+      visitorNotes.push(question);
+      handoff.hidden = false;
+    }
     const reply=answer(question);
     message(question,true);
     message(reply.text,false,reply.link);
@@ -149,6 +157,13 @@
   }
   input.addEventListener('input',()=>{send.disabled=!input.value.trim();});
   form.addEventListener('submit',event=>{event.preventDefault();submit(input.value);});
+  handoff.addEventListener('click', () => {
+    if (!projectBrief.value.trim() || projectBrief.value === transferredNotes) {
+      transferredNotes = visitorNotes.join('\n').slice(0, projectBrief.maxLength);
+      projectBrief.value = transferredNotes;
+    }
+    requestAnimationFrame(() => projectBrief.focus());
+  });
   suggestions(start);
   chat.querySelector('.desk-tools').hidden=false;
 })();

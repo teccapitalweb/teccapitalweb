@@ -24,6 +24,8 @@
 .desk-form button { width:2.65rem; height:2.65rem; display:grid; place-items:center; border:0; border-radius:6px; background:#254a60; color:#fff; font:1.55rem/1 Arial,sans-serif; }.desk-form button:disabled { opacity:.55; cursor:default; }
 .service-desk :focus-visible { outline:2px solid #5c97b8; outline-offset:2px; }
 .desk-noscript { padding:1rem; }
+.desk-handoff { display:inline-flex; align-items:center; gap:.4rem; min-height:44px; margin-top:.25rem; color:#255675; font-size:.88rem; text-decoration:underline; text-underline-offset:.16em; }
+.desk-handoff[hidden] { display:none; }
 @media(max-width:730px) {
  .desk-layout { grid-template-columns:minmax(0,1fr); }.desk-intro h2 { font-size:clamp(3.1rem,12vw,4.8rem); }
  .desk-intro h2 em { display:inline; }.desk-cases { margin-top:.7rem; }
