@@ -20,6 +20,8 @@
   position:relative; inset:auto; margin-top:auto; padding-top:clamp(1.6rem,3vw,3rem);
   column-gap:clamp(1.3rem,4vw,4rem);
 }
+.inquiry .whatsapp-direct { background:#d2e1fa; color:#142849; margin-bottom:1rem; }
+.inquiry .whatsapp-direct:hover { background:#e8f0ff; }
 .trust-row { scroll-margin-top:6rem; }
 .trust-row > span { flex:none; }
 .trust-row > .trust-grid {
