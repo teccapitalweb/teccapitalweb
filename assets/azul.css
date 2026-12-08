@@ -6,7 +6,7 @@
   .mast .nav-cta { min-height:44px; font-size:.82rem; line-height:1.15; padding:.5rem .85rem; }
   .mast .cta-article { display:none; }
   .mast .menu { width:44px; height:44px; padding:0; }
-  .mast nav a,.hero-actions .quiet-link,.trust-row > a,.desk-bar a,.contacts a,.foot a,
+  .mast nav a,.hero-actions .quiet-link,.desk-bar a,.contacts a,.foot a,
   .desk-intro .desk-cases,.signature-note a { min-height:44px; display:inline-flex; align-items:center; }
   .cover .project-switch button,.folio-controls button,.desk-options button,#motion,#umbrella { min-height:44px; }
   .desk-form button { min-width:44px; min-height:44px; }
@@ -20,7 +20,8 @@
   position:relative; inset:auto; margin-top:auto; padding-top:clamp(1.6rem,3vw,3rem);
   column-gap:clamp(1.3rem,4vw,4rem);
 }
-.trust-row > a { flex:none; }
+.trust-row { scroll-margin-top:6rem; }
+.trust-row > span { flex:none; }
 .trust-row > .trust-grid {
   display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); flex:1;
   width:100%; max-width:66rem; gap:1rem clamp(1rem,2.3vw,2.7rem); justify-items:center;

@@ -76,7 +76,7 @@ body { background: #090a0c; }
 .node small { color: #68675f; line-height: 1.21; }
 .node b { display: block; font-size: clamp(.71rem,.9vw,.92rem); line-height:1.2; margin-top:.17rem; }
 .trust-row { display: flex; justify-content: space-between; align-items: center; gap: 2.5rem; position: absolute; z-index: 4; left: var(--pad); right: var(--pad); bottom: 4.2%; color: #e6e2dc; }
-.trust-row > a { font-size: .83rem; }
+.trust-row > span { font-size: .83rem; }
 .trust-row > div { display:flex; align-items:center; justify-content:space-between; gap:clamp(2rem,5vw,5.5rem); }
 .trust-row img { width: clamp(5rem,8vw,8.25rem); height: 2.4rem; object-fit: contain; opacity: .88; }
 .section-heading h2,.studio h2,.services h2,.clients h2,.process h2,.faq h2,.contact h2,.case-body h2 { font-family:var(--serif); letter-spacing:-.06em; line-height:1.03; }
