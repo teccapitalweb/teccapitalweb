@@ -34,36 +34,10 @@
 @media(max-width:440px) {
   .trust-row > .trust-grid { grid-template-columns:repeat(3,minmax(0,1fr)); }
 }
-.hero-main .service-counter { display:grid; justify-items:stretch; }
-.service-counter .service-reel {
-  position:relative; display:block; height:1.18em; line-height:1.18; overflow:hidden;
-  white-space:nowrap; text-align:center; perspective:8em;
-}
-.service-reel > span { display:none; position:absolute; inset:0; }
-.service-reel > .is-current,.service-reel > .is-leaving { display:block; }
-.service-reel > :is(.is-entering,.is-leaving) {
-  /* A hinge behind the type gives both faces the same curved path. */
-  transform-origin:50% 50% -.94em;
-  animation-duration:.78s;
-  animation-timing-function:cubic-bezier(.48,.04,.16,1);
-  animation-fill-mode:both;
-}
-.service-reel > .is-entering { animation-name:service-roll-in; }
-.service-reel > .is-leaving { animation-name:service-roll-out; }
-.service-reel:nth-child(2) > :is(.is-entering,.is-leaving) { animation-delay:45ms; }
-@keyframes service-roll-in {
-  from { transform:rotateX(-78deg); opacity:0; }
-  to { transform:rotateX(0); opacity:1; }
-}
-@keyframes service-roll-out {
-  from { transform:rotateX(0); opacity:1; }
-  to { transform:rotateX(78deg); opacity:0; }
-}
-@media(max-width:680px) { .hero-main h1.service-counter { font-size:clamp(1.85rem,8.9vw,3.65rem); } }
-@media(prefers-reduced-motion:reduce) {
-  .service-reel > :is(.is-entering,.is-leaving) { animation:none; }
-  .service-reel > .is-leaving { display:none; }
-}
+.hero-main h1 { max-width:72rem; margin-inline:auto; font-size:clamp(2.65rem,5.2vw,5.3rem); }
+.hero-main h1 em { display:block; font-size:.88em; }
+.hero-actions { flex-wrap:wrap; }
+@media(max-width:680px) { .hero-main h1 { font-size:clamp(2.1rem,7.3vw,3.35rem); } }
 .cover .spark { color:#b6d1ff; }
 .rain-top .motion-control { background:#152f71; flex:none; }
 .rain-top .micro:nth-child(2) { margin-right:auto; }
