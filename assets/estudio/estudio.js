@@ -20,6 +20,7 @@ document.addEventListener("keydown", (event) => {
 });
 
 const caseDialog = document.querySelector("#case");
+const caseDemos = caseDialog.querySelectorAll("[data-case-demo]");
 function openCase(card) {
   const image = document.querySelector("#case-img");
   image.alt = card.dataset.photoAlt || "";
@@ -32,6 +33,7 @@ function openCase(card) {
   const link = document.querySelector("#case-link");
   link.href = card.href;
   link.textContent = card.dataset.action;
+  caseDemos.forEach(demo => { demo.hidden = demo.dataset.caseDemo !== card.id; });
   caseDialog.showModal();
   caseDialog.scrollTop = 0;
 }

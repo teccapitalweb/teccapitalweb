@@ -49,6 +49,13 @@
 html { scrollbar-gutter:stable; }
 html:has(#case[open]) { overflow:hidden; }
 body:has(#case[open]) { overflow:visible; }
+.case-demo { padding:clamp(1.1rem,4vw,2.5rem); background:#f4f3ed; color:#202941; border-top:1px solid #d5d9df; }
+.case-demo h3 { font-size:clamp(1.45rem,3vw,2rem); margin:0 0 .35rem; }
+.case-demo ol { padding:0; margin:1.4rem 0 0; list-style:none; display:grid; gap:1.5rem; }
+.case-demo figure { margin:0; overflow:hidden; border:1px solid #c5cdd6; border-radius:.65rem; background:#fff; }
+.case-demo img { display:block; width:100%; height:auto; }
+.case-demo figcaption { padding:.85rem 1rem; border-top:1px solid #e1e5ea; }
+.case-demo figcaption p { margin:.3rem 0 0; color:#4d5360; }
 .cover .project-switch button[aria-pressed=true] { background:#354c70; color:#e4eeff; }
 .portal .atelier-button { background:#d2e1fa; color:#142849; }
 .portal .atelier-button:hover { background:#e8f0ff; }
