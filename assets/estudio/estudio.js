@@ -21,6 +21,9 @@ document.addEventListener("keydown", (event) => {
 
 const caseDialog = document.querySelector("#case");
 const caseDemos = caseDialog.querySelectorAll("[data-case-demo]");
+const shareableCases = new Set(["case-agroclub", "case-praxia"]);
+let returnHash = "#casos";
+
 function openCase(card) {
   const image = document.querySelector("#case-img");
   image.alt = card.dataset.photoAlt || "";
@@ -37,12 +40,40 @@ function openCase(card) {
   caseDialog.showModal();
   caseDialog.scrollTop = 0;
 }
+
+function openLinkedCase() {
+  const id = location.hash.slice(1);
+  if (shareableCases.has(id) && caseDialog.showModal) {
+    openCase(document.getElementById(id));
+  } else if (caseDialog.open) {
+    caseDialog.close();
+  }
+}
+window.addEventListener("hashchange", (event) => {
+  const previousHash = new URL(event.oldURL).hash;
+  returnHash = shareableCases.has(previousHash.slice(1)) ? "#casos" : previousHash;
+  openLinkedCase();
+});
+document.addEventListener("DOMContentLoaded", openLinkedCase);
+
 document.querySelectorAll(".project-print, [data-open]").forEach(link => {
   link.addEventListener("click", event => {
     if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || !caseDialog.showModal) return;
     event.preventDefault();
-    openCase(link.dataset.open ? document.getElementById("case-" + link.dataset.open) : link);
+    const card = link.dataset.open ? document.getElementById("case-" + link.dataset.open) : link;
+    if (shareableCases.has(card.id)) {
+      returnHash = location.hash;
+      history.replaceState(history.state, "", "#" + card.id);
+    }
+    openCase(card);
   });
+});
+caseDialog.addEventListener("close", () => {
+  if (shareableCases.has(location.hash.slice(1))) {
+    const url = new URL(location.href);
+    url.hash = returnHash;
+    history.replaceState(history.state, "", url);
+  }
 });
 caseDialog
   .querySelector(".close")

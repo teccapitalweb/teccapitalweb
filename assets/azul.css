@@ -22,6 +22,8 @@
 }
 .inquiry .whatsapp-direct { background:#d2e1fa; color:#142849; margin-bottom:1rem; }
 .inquiry .whatsapp-direct:hover { background:#e8f0ff; }
+.service-case-links { grid-column:2; display:grid; justify-items:start; gap:.2rem; padding:0; margin:.8rem 0 0; list-style:none; }
+.service-case-links a { display:inline-flex; align-items:center; min-height:44px; color:#d8eaff; text-decoration:underline; text-underline-offset:.2em; }
 .trust-row { scroll-margin-top:6rem; }
 .trust-row > span { flex:none; }
 .trust-row > .trust-grid {
